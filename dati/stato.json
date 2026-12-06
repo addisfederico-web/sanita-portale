@@ -131,5 +131,12 @@
   "dataset": "Strutture di ricovero pubbliche  e equiparate presenti nel territorio della ASL",
   "righe": 508,
   "url": "https://www.dati.salute.gov.it/sites/default/files/2025-01/Strutture_di_ricovero_pubbliche_presenti_nel_territorio_della_ASL.csv"
+ },
+ "ao_aou_irccs/AO_AOU_e_IRCCS_pubblici_2010-2022.csv": {
+  "sha256": "6439966ea68c6f087ae155a5f38a69b50472f2fb1f1376f9a23e0e24602ff081",
+  "file_originale": "AO, AOU e IRCCS pubblici_2010-2022.csv",
+  "dataset": "Aziende Ospedaliere, Aziende Ospedaliere Universitarie e IRCCS pubblici (anche costituiti in fondazione)",
+  "righe": 1368,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/AO%2C%20AOU%20e%20IRCCS%20pubblici_2010-2022.csv"
  }
 }
