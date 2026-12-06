@@ -32,14 +32,14 @@ DATASET = {
     "parafarmacie": (r"^parafarmacie$", True),
     "posti_letto_stabilimento": (r"posti letto per stabilimento ospedaliero", False),
     "posti_letto_struttura": (r"posti letto per struttura ospedaliera", False),
-    "strutture_ricovero_asl": (r"strutture di ricovero pubbliche presenti nel territorio", False),
-    "strutture_ricovero_anagrafe": (r"anagrafe e di attivit. delle strutture di ricovero", False),
+    "strutture_ricovero_asl": (r"strutture di ricovero.*territorio", False),
+    "strutture_ricovero_anagrafe": (r"anagrafe.*strutture di ricovero|strutture di ricovero.*anagrafe", False),
     "case_di_cura_accreditate": (r"case di cura accreditate", False),
     "consultori": (r"^consultori familiari", False),
     "asl": (r"aziende sanitarie locali", False),
     "asl_comuni": (r"corrispondenze asl.comuni", False),
     "strutture_asl": (r"strutture e attivit. asl", False),
-    "ao_aou_irccs": (r"ao, aou e irccs", False),
+    "ao_aou_irccs": (r"irccs", False),
 }
 DATI = Path("dati")
 STATO = DATI / "stato.json"
