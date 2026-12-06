@@ -1,4 +1,4 @@
-# sanita-portale-immobiliare
+# sanita-portale
 
 Strutture sanitarie in Italia dal portale Open Data del Ministero della Salute: farmacie, parafarmacie, ospedali e posti letto, strutture di ricovero, case di cura accreditate, consultori, ASL e corrispondenza ASL-comuni.
 
