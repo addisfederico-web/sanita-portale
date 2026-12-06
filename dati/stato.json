@@ -131,33 +131,5 @@
   "dataset": "Strutture di ricovero pubbliche  e equiparate presenti nel territorio della ASL",
   "righe": 508,
   "url": "https://www.dati.salute.gov.it/sites/default/files/2025-01/Strutture_di_ricovero_pubbliche_presenti_nel_territorio_della_ASL.csv"
- },
- "ao_aou_irccs/AO_AOU_e_IRCCS_pubblici_2010-2022.csv": {
-  "sha256": "6439966ea68c6f087ae155a5f38a69b50472f2fb1f1376f9a23e0e24602ff081",
-  "file_originale": "AO, AOU e IRCCS pubblici_2010-2022.csv",
-  "dataset": "Aziende Ospedaliere, Aziende Ospedaliere Universitarie e IRCCS pubblici (anche costituiti in fondazione)",
-  "righe": 1368,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/AO%2C%20AOU%20e%20IRCCS%20pubblici_2010-2022.csv"
- },
- "ao_aou_irccs/C_17_dataset_121_0_upFile_1_.csv": {
-  "sha256": "19408caba03cfd8ff248de7679522bb8794ff6d48f84279147912b648528fe9b",
-  "file_originale": "C_17_dataset_121_0_upFile (1).csv",
-  "dataset": "Personale con rapporto di lavoro flessibile delle ASL, Aziende Ospedaliere, Aziende Ospedaliere Universitarie e degli IRCCS pubblici (anche costituiti in fondazione), per ruolo - 2020",
-  "righe": 1938,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/2026-07/C_17_dataset_121_0_upFile%20%281%29.csv"
- },
- "ao_aou_irccs/C_17_dataset_192_0_upFile.csv": {
-  "sha256": "d98576e15c1d18744803b9d4fe89c4533cb767b156811b1992d2d98444021e91",
-  "file_originale": "C_17_dataset_192_0_upFile.csv",
-  "dataset": "Personale con rapporto di lavoro flessibile delle ASL, Aziende Ospedaliere, Aziende Ospedaliere Universitarie e degli IRCCS pubblici (anche costituiti in fondazione), per ruolo - 2021",
-  "righe": 2128,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/2026-07/C_17_dataset_192_0_upFile.csv"
- },
- "ao_aou_irccs/T2_per_OpenData_2022.csv": {
-  "sha256": "206f9c6b31a1bb83e5cf592819a20b7a5ed58a551ad915c86c00aa1926a1a687",
-  "file_originale": "T2_per_OpenData_2022.csv",
-  "dataset": "Personale con rapporto di lavoro flessibile delle ASL, Aziende Ospedaliere, Aziende Ospedaliere Universitarie e degli IRCCS pubblici (anche costituiti in fondazione), per ruolo - 2022",
-  "righe": 2210,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/2026-07/T2_per_OpenData_2022.csv"
  }
 }

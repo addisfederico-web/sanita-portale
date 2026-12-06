@@ -39,7 +39,7 @@ DATASET = {
     "asl": (r"aziende sanitarie locali", False),
     "asl_comuni": (r"corrispondenze asl.comuni", False),
     "strutture_asl": (r"strutture e attivit. asl", False),
-    "ao_aou_irccs": (r"irccs", False),
+    "ao_aou_irccs": (r"^(ao, aou e irccs|aziende ospedaliere, aziende ospedaliere universitarie e irccs)", False),
 }
 DATI = Path("dati")
 STATO = DATI / "stato.json"
