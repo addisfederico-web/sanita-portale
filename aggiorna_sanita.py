@@ -19,7 +19,10 @@ import sys
 import time
 from pathlib import Path
 
+import ssl
+
 import requests
+from requests.adapters import HTTPAdapter
 
 PORTALE = "https://www.dati.salute.gov.it"
 CATALOGO = PORTALE + "/page-data/index/page-data.json"
@@ -40,7 +43,19 @@ DATASET = {
 }
 DATI = Path("dati")
 STATO = DATI / "stato.json"
+class TLSCompatibile(HTTPAdapter):
+    """Il server del portale rifiuta l'handshake con il livello di sicurezza predefinito di OpenSSL 3:
+    si accettano anche le cifrature più vecchie che usa (solo per questo sito)."""
+    def init_poolmanager(self, *a, **kw):
+        ctx = ssl.create_default_context()
+        ctx.set_ciphers("DEFAULT@SECLEVEL=1")
+        ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+        kw["ssl_context"] = ctx
+        return super().init_poolmanager(*a, **kw)
+
+
 S = requests.Session()
+S.mount("https://www.dati.salute.gov.it", TLSCompatibile())
 S.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) dati-sanita/1.0", "Accept": "text/csv,application/json,*/*"})
 
 
