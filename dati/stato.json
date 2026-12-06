@@ -1,0 +1,128 @@
+{
+ "farmacie/farmacie.csv": {
+  "sha256": "a62e0976cb742e92607ca7251a0dc589d58720bdf966c6866c7adf901567960c",
+  "file_originale": "FRM_FARMA_5_20261204.csv",
+  "dataset": "Farmacie",
+  "righe": 59335,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261204.csv"
+ },
+ "parafarmacie/parafarmacie.csv": {
+  "sha256": "0f6177b5819033e258e2a842b2a90a3dd0c05c8c197b03689147fa8eafef5ffa",
+  "file_originale": "FRM_PFARMA_7_20261204.csv",
+  "dataset": "Parafarmacie",
+  "righe": 13940,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_PFARMA_7_20261204.csv"
+ },
+ "posti_letto_stabilimento/C_17_dataset_115_0_upFile.csv": {
+  "sha256": "bf16be1197b79cde6c931924427ba467a4a9a0dbdfe64119437fd83991851d34",
+  "file_originale": "C_17_dataset_115_0_upFile.csv",
+  "dataset": "Posti letto per stabilimento ospedaliero e disciplina 2020",
+  "righe": 11448,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_115_0_upFile.csv"
+ },
+ "posti_letto_stabilimento/C_17_dataset_153_0_upFile.csv": {
+  "sha256": "cf0fe27f0310cc22d52393945b725794e5d59109d67e667af99dd2a17c9f16e3",
+  "file_originale": "C_17_dataset_153_0_upFile.csv",
+  "dataset": "Posti letto per stabilimento ospedaliero e disciplina 2021",
+  "righe": 11664,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_153_0_upFile.csv"
+ },
+ "posti_letto_stabilimento/C_17_dataset_96_0_upFile.csv": {
+  "sha256": "abad2f34034c2514624f93511af059a052590d3fa08ceab1d9efc1609b89629a",
+  "file_originale": "C_17_dataset_96_0_upFile.csv",
+  "dataset": "Posti letto per stabilimento ospedaliero e disciplina dal 2010 al 2019",
+  "righe": 117793,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_96_0_upFile.csv"
+ },
+ "posti_letto_stabilimento/Posti_letto_per_stabilimento_ospedaliero_e_disciplina_2022.csv": {
+  "sha256": "9cb57b7fef9ca186cfab8a9221d420365f6867b292635519d21e81ec632f7416",
+  "file_originale": "Posti letto per stabilimento ospedaliero e disciplina_2022.csv",
+  "dataset": "Posti letto per stabilimento ospedaliero e disciplina 2022",
+  "righe": 11736,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2022.csv"
+ },
+ "posti_letto_stabilimento/Posti_letto_per_stabilimento_ospedaliero_e_disciplina_2023_0.csv": {
+  "sha256": "e7e2d5eff27740472dffd1cdb7835c51bd63baecef6c621d3ef75470c73e5662",
+  "file_originale": "Posti letto per stabilimento ospedaliero e disciplina_2023_0.csv",
+  "dataset": "Posti letto per stabilimento ospedaliero e disciplina 2023",
+  "righe": 11653,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2025-07/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2023_0.csv"
+ },
+ "posti_letto_struttura/C_17_dataset_114_0_upFile.csv": {
+  "sha256": "0466417b3134cf14731ec2397272e3d3b4aab484c6275a835ae71dcf2a7b7e05",
+  "file_originale": "C_17_dataset_114_0_upFile.csv",
+  "dataset": "Posti letto per struttura ospedaliera 2020",
+  "righe": 1802,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_114_0_upFile.csv"
+ },
+ "posti_letto_struttura/C_17_dataset_18_0_upFile.csv": {
+  "sha256": "b9d4a80f777906a17d3cbcd8e1ce3365ede8e49513d838cb74df1a886b1789de",
+  "file_originale": "C_17_dataset_18_0_upFile.csv",
+  "dataset": "Posti letto per struttura ospedaliera dal 2010 al 2019",
+  "righe": 19095,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_18_0_upFile.csv"
+ },
+ "posti_letto_struttura/Posti_letto_per_struttura_ospedaliera_2021.csv": {
+  "sha256": "88ce3c63cbd9e1e09283dbc6c63d58051129926cc1da9d7a1fd728d01cf1bf84",
+  "file_originale": "Posti letto per struttura ospedaliera_2021.csv",
+  "dataset": "Posti letto per struttura ospedaliera 2021",
+  "righe": 1815,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/Posti%20letto%20per%20struttura%20ospedaliera_2021.csv"
+ },
+ "posti_letto_struttura/Posti_letto_per_struttura_ospedaliera_2022_0.csv": {
+  "sha256": "c082ff4eb954cb6ec764303bfb02dad0bc583f7fccdea96a835a434cc2800233",
+  "file_originale": "Posti letto per struttura ospedaliera_2022_0.csv",
+  "dataset": "Posti letto per struttura ospedaliera 2022",
+  "righe": 1805,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/Posti%20letto%20per%20struttura%20ospedaliera_2022_0.csv"
+ },
+ "posti_letto_struttura/Posti_letto_per_struttura_ospedaliera_2023.csv": {
+  "sha256": "72395a289aaa17d6bec4dc9efeca839d70757f3a40c6014656d33ac3b34a7d7b",
+  "file_originale": "Posti letto per struttura ospedaliera_2023.csv",
+  "dataset": "Posti letto per struttura ospedaliera 2023",
+  "righe": 1798,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2025-07/Posti%20letto%20per%20struttura%20ospedaliera_2023.csv"
+ },
+ "case_di_cura_accreditate/Case_di_Cura_Accreditate_presenti_nel_territorio_della_ASL.csv": {
+  "sha256": "374e7c927e7db0490ea89eb37283ecbb520ebbc0494a8021133d9d491bfc388a",
+  "file_originale": "Case_di_Cura_Accreditate_presenti_nel_territorio_della_ASL.csv",
+  "dataset": "Case di cura accreditate presenti nel territorio della ASL",
+  "righe": 485,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-05/Case_di_Cura_Accreditate_presenti_nel_territorio_della_ASL.csv"
+ },
+ "consultori/C_17_dataset_70_0_upFile.csv": {
+  "sha256": "6427d3a935049a2fdf85c1883b9339830c997f49b5ff016ea4e72e3822077ff0",
+  "file_originale": "C_17_dataset_70_0_upFile.csv",
+  "dataset": "Consultori familiari",
+  "righe": 2267,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_70_0_upFile.csv"
+ },
+ "consultori/Consultori_familiari.csv": {
+  "sha256": "3718aaf3dbfda6eba82ed035bb91c82897c34a0b8eb4879da019fdf332ebd48b",
+  "file_originale": "Consultori_familiari.csv",
+  "dataset": "Consultori familiari - Anno 2022",
+  "righe": 2164,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-05/Consultori_familiari.csv"
+ },
+ "asl/ASL_2010-2026.csv": {
+  "sha256": "e76c4c448c02347e77d8368744682bbfbf8766a59b5aac6436d651eb12abfdde",
+  "file_originale": "ASL_2010-2026.csv",
+  "dataset": "Aziende Sanitarie Locali - ASL",
+  "righe": 2022,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2026-04/ASL_2010-2026.csv"
+ },
+ "asl_comuni/ASL_comuni_popolazione_2024.csv": {
+  "sha256": "eb2dc2f1a38f953326d76d8a2c56fc1539f6db9d70408a47c60d64b132325ab5",
+  "file_originale": "ASL_comuni_popolazione_2024.csv",
+  "dataset": "Corrispondenze ASL-Comuni e popolazione residente - anno 2024",
+  "righe": 7898,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2026-05/ASL_comuni_popolazione_2024.csv"
+ },
+ "strutture_asl/Strutture_e_attivit__ASL.csv": {
+  "sha256": "d1e2044c67b4d6686f2dc24a82203b4a3a87a0ec6b9a6006b05fabe70ff74913",
+  "file_originale": "Strutture_e_attività_ASL.csv",
+  "dataset": "Strutture e attività ASL",
+  "righe": 106,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/2024-05/Strutture_e_attivit%C3%A0_ASL.csv"
+ }
+}
